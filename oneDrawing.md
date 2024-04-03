@@ -17,3 +17,5 @@ Simply Sketch is an application that can provide great help to both beginners an
 ![](https://is2-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/3c/23/a83c2311-13bb-4143-a4c1-ede9a324cf8c/9daf679d-e0ac-4105-97ee-f3f14d2c25c4_6.7_U622a_U56fe2.jpg/0x0ss.png)
 
 ![](https://raw.githubusercontent.com/mzm008/staticres/main/simpledraw/appstore_qrcode.png)
+You can download this app in ios app store.
+You can also email us using this billy.ma@qq.com
