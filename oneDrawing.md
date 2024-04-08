@@ -1,6 +1,8 @@
 【oneDrawing】
 
-App Name: Simply Sketch
+### App Name: “oneDrawing”
+
+![](https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/fd/05/e9fd0503-7250-9be0-437c-f58eed232bad/AppIcon-1x_U007epad-0-10-0-85-220-0.png/170x170bb.png)
 
 Simply Sketch is your personalized art studio that lets your artistic inspirations bloom at your fingertips. This application allows users to choose a base image and redraw it with your own innovation and imagination, enabling you to quickly and easily turn your artistic ideas into reality.
 
